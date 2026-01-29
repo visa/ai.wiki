@@ -1,4 +1,4 @@
-The **Visa Intelligent Commerce Documentation MCP Server** provides AI‑agents with integration guides, examples, and tool definitions to help automate MCP development.
+The **Visa Intelligent Commerce Documentation MCP Server** provides AI‑agents with integration guides, examples, and tool definitions to help automate MCP development, including both MCP‑based and direct Visa API integrations.
 
 📍 Endpoint:
 https://sandbox.mcp.visa.com/mcp/doc
@@ -7,12 +7,13 @@ https://sandbox.mcp.visa.com/mcp/doc
 
 🛠️ **get-docs**
 
-Returns structured documentation for MCP integration, including:
-* Authentication patterns
-* Workflow & code examples
-* Tool definitions 
-* Payload schemas
-* Best practices for AI‑driven implementations
+Returns structured documentation for Visa Intelligent Commerce and Visa Developer Center integrations, including:
+* Authentication patterns (MCP tokens, X‑Pay, MLE)
+* Workflow & code examples for MCP and direct API flows
+* Tool definitions for VIC MCP server
+* Payload schemas for VIC APIs and related services
+* Best practices for AI‑driven implementations across MCP and REST APIs
+
 
 Use this tool to give your agent the full knowledge base required to generate correct integration code.
 
